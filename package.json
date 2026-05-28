@@ -1,0 +1,24 @@
+{
+  "name": "hf-game-asset-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for generating 2D game assets and sprites using HuggingFace Inference Endpoints",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "tsx test.ts"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^4.13.18",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "sharp": "^0.33.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
